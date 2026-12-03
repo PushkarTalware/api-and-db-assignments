@@ -1,0 +1,184 @@
+{
+  "works": [
+    {
+      "title": "The art of computer programming",
+      "authors": [
+        {
+          "name": "Donald Knuth"
+        }
+      ],
+      "first_publish_year": 1968
+    },
+    {
+      "title": "The C Programming Language",
+      "authors": [
+        {
+          "name": "Brian W. Kernighan"
+        },
+        {
+          "name": "Dennis MacAlistair Ritchie"
+        }
+      ],
+      "first_publish_year": 1978
+    },
+    {
+      "title": "Structured Computer Organization",
+      "authors": [
+        {
+          "name": "Andrew S. Tanenbaum"
+        }
+      ],
+      "first_publish_year": 1975
+    },
+    {
+      "title": "Introduction to Algorithms",
+      "authors": [
+        {
+          "name": "Thomas H. Cormen"
+        },
+        {
+          "name": "Charles E. Leiserson"
+        },
+        {
+          "name": "Ronald L. Rivest"
+        },
+        {
+          "name": "Clifford Stein"
+        }
+      ],
+      "first_publish_year": 1990
+    },
+    {
+      "title": "Software Engineering",
+      "authors": [
+        {
+          "name": "Roger S. Pressman"
+        },
+        {
+          "name": "Bruce Maxim"
+        }
+      ],
+      "first_publish_year": 1982
+    },
+    {
+      "title": "Numerical methods for engineers",
+      "authors": [
+        {
+          "name": "Steven C. Chapra"
+        },
+        {
+          "name": "Raymond P. Canale"
+        }
+      ],
+      "first_publish_year": 1985
+    },
+    {
+      "title": "Game AI Pro 360",
+      "authors": [
+        {
+          "name": "Steve Rabin"
+        }
+      ],
+      "first_publish_year": 2019
+    },
+    {
+      "title": "Clean Code",
+      "authors": [
+        {
+          "name": "Robert C. Martin"
+        }
+      ],
+      "first_publish_year": 2008
+    },
+    {
+      "title": "Design Patterns",
+      "authors": [
+        {
+          "name": "Erich Gamma"
+        },
+        {
+          "name": "Richard Helm"
+        },
+        {
+          "name": "Ralph Johnson"
+        },
+        {
+          "name": "John Vlissides"
+        }
+      ],
+      "first_publish_year": 1994
+    },
+    {
+      "title": "The Pragmatic Programmer",
+      "authors": [
+        {
+          "name": "David Thomas"
+        },
+        {
+          "name": "Andrew Hunt"
+        }
+      ],
+      "first_publish_year": 1999
+    },
+    {
+      "title": "Code Complete",
+      "authors": [
+        {
+          "name": "Steve McConnell"
+        }
+      ],
+      "first_publish_year": 1993
+    },
+    {
+      "title": "Head First Design Patterns",
+      "authors": [
+        {
+          "name": "Eric Freeman"
+        },
+        {
+          "name": "Elisabeth Robson"
+        }
+      ],
+      "first_publish_year": 2004
+    },
+    {
+      "title": "Python Crash Course",
+      "authors": [
+        {
+          "name": "Eric Matthes"
+        }
+      ],
+      "first_publish_year": 2015
+    },
+    {
+      "title": "Deep Learning",
+      "authors": [
+        {
+          "name": "Ian Goodfellow"
+        },
+        {
+          "name": "Yoshua Bengio"
+        },
+        {
+          "name": "Aaron Courville"
+        }
+      ],
+      "first_publish_year": 2016
+    },
+    {
+      "title": "Operating System Concepts",
+      "authors": [
+        {
+          "name": "Abraham Silberschatz"
+        },
+        {
+          "name": "Peter Baer Galvin"
+        },
+        {
+          "name": "Greg Gagne"
+        }
+      ],
+      "first_publish_year": 1983
+    }
+  ]
+}
